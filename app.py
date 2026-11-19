@@ -18,7 +18,7 @@ D = {
     "about": [
         "I am a <b>B.Tech Data Science</b> student at Technocrats Institute of Technology, Bhopal, and I am looking for a <b>full-time data science role</b>.",
         "My strength is <b>end-to-end work</b>: I scrape and clean data, explore it with statistics, build and compare machine learning models, and deploy them as apps. My capstone, a real estate <b>price prediction and recommendation platform on AWS</b>, is the best example.",
-        "I have also built an <b>email spam classifier</b> and a <b>mental health score predictor</b>, and I keep learning through Kaggle, NVIDIA and Anthropic courses.",
+        "I have also built an <b>email spam classifier</b> and a <b>mental health score predictor</b>, and I keep learning through Kaggle, HackerRank, NVIDIA and Anthropic courses.",
     ],
     "facts": [("Based in", "Bhopal, India"), ("Education", "B.Tech, CSE (Data Science)"), ("College", "Technocrats Institute of Technology, Bhopal"), ("Email", "sohail438216@gmail.com")],
     "project": {
@@ -49,20 +49,15 @@ D = {
         {"name": "Email Spam Classifier", "tag": "End-to-end project · Machine Learning", "desc": "A machine learning model that detects spam emails, built end to end and deployed as a live web app with Streamlit.", "stack": ["Python", "Machine Learning", "Streamlit"], "github": "https://github.com/sohail73/Email-Spam-Classifier", "demo": "https://email-spam-classifier-webapp.streamlit.app/"},
         {"name": "Mental Health Score Predictor", "tag": "Machine Learning", "desc": "A machine learning project that predicts a mental health score from input data.", "stack": ["Python", "Machine Learning"], "github": "", "demo": "", "soon": True},
     ],
-    "certs": [  # (issuer, title, image file name inside the certs/ folder, type)
-        ("Kaggle", "Python", "kaggle-python", "Certificate"),
-        ("Kaggle", "Intro to Machine Learning", "kaggle-ml", "Certificate"),
-        ("NVIDIA", "Fundamentals of Deep Learning", "nvidia-deep-learning", "Certificate"),
-        ("Anthropic", "Claude Code 101", "claude-code-101", "Badge"),
+    "certs": [  # (issuer, title, image file name inside certs/, type, verify link)
+        ("Kaggle", "Python", "kaggle-python", "Certificate", "https://www.kaggle.com/learn/certification/sohail73/python"),
+        ("Kaggle", "Intro to Machine Learning", "kaggle-ml", "Certificate", "https://www.kaggle.com/learn/certification/sohail73/intro-to-machine-learning"),
+        ("HackerRank", "SQL (Basic)", "hackerrank-sql", "Certificate", "https://www.hackerrank.com/certificates/iframe/76bd70caa88c"),
+        # ("NVIDIA", "Fundamentals of Deep Learning", "nvidia-deep-learning", "Certificate", ""),  # add back when the image is ready
+        ("Anthropic", "Claude Code 101", "claude-code-101", "Badge", "https://academy.claude.com/verify/d6d1cecb97ac0529a8d2eea9652d2986"),
     ],
-    "groups": {
-        "Programming & Databases": ("Write code, query and manage data", ["Python", "SQL", "MySQL"], ""),
-        "Data Analysis": ("Clean, transform and analyse data", ["Pandas", "NumPy", "Statistics"], "Cleaning, EDA, feature engineering and outlier handling in my Real Estate project."),
-        "ML & Deep Learning": ("Build and evaluate predictive models", ["Machine Learning", "Deep Learning"], "Compared 10 regression models in my Real Estate project. Completed NVIDIA's Fundamentals of Deep Learning."),
-        "Data Collection": ("Collect data from the web", ["Web Scraping"], "Self-scraped the 99acres listings used in my Real Estate project."),
-        "Data Visualization": ("Turn data into clear visuals", ["Plotly", "Matplotlib", "Seaborn", "Power BI", "Excel"], "Built an analytics module with maps, word clouds, scatter, pie and box plots."),
-        "Apps & Version Control": ("Deploy apps and track code", ["Streamlit", "Git", "GitHub"], "Deployed my Real Estate app with Streamlit on AWS."),
-    },
+    "skills": ["Python", "SQL", "MySQL", "Pandas", "NumPy", "Statistics", "Machine Learning", "Deep Learning", "Web Scraping",
+               "Plotly", "Matplotlib", "Seaborn", "Power BI", "Excel", "Streamlit", "Git", "GitHub"],
     "orbit": [
         (1, "icon", "python", "Python"), (1, "icon", "pandas", "Pandas"), (1, "icon", "numpy", "NumPy"), (1, "text", "ML", "Machine Learning"), (1, "text", "DL", "Deep Learning"),
         (2, "text", "σ", "Statistics"), (2, "text", "SQL", "SQL"), (2, "icon", "mysql", "MySQL"),
@@ -330,7 +325,7 @@ button[data-baseweb="tab"]{font-family:'JetBrains Mono';letter-spacing:.1em;text
  .panel{padding:18px 14px!important;border-radius:22px}
  .pbar{flex-direction:column;align-items:flex-start;gap:6px}
  .pg{grid-template-columns:1fr!important}.feat h3{font-size:1.6rem}
- .orbit{width:540px!important;max-width:none!important;position:relative;left:50%;margin:0 0 -205px -270px!important;transform:scale(.62);transform-origin:center top}
+ .orbit{width:580px!important;max-width:none!important;position:relative;left:50%;margin:0 0 -244px -290px!important;transform:scale(.58);transform-origin:center top}
  .foot{flex-direction:column;gap:6px;text-align:center}
 }
 
@@ -392,6 +387,41 @@ button[data-baseweb="tab"]{font-family:'JetBrains Mono';letter-spacing:.1em;text
 .sr .pf2{margin:8px 0 0 34px;font-size:.82rem;color:#8A8A8A;line-height:1.55}
 @supports (animation-timeline:scroll()){.sr{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
 @media(max-width:800px){.sr .ds{display:none}.sr .tls,.sr .pf2{margin-left:0}.sr h4{font-size:1.15rem}}
+
+.cg{grid-template-columns:repeat(4,1fr)!important}
+.cc .vf{display:inline-flex;margin-top:12px;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.3);color:#F2F2F2;font-size:.78rem;font-weight:600;text-decoration:none;transition:.25s}
+.cc .vf:hover{background:rgba(255,255,255,.14);border-color:#fff}
+@media(max-width:1000px){.cg{grid-template-columns:repeat(2,1fr)!important}}
+@media(max-width:800px){.cg{grid-template-columns:repeat(2,1fr)!important}}
+
+.orbit{width:580px!important;height:580px!important}
+.orbit .aura{position:absolute;inset:14%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,.04) 55%,transparent 70%);filter:blur(28px);animation:breath 6s ease-in-out infinite}
+@keyframes breath{50%{transform:scale(1.2);opacity:.65}}
+.orbit .sweep{position:absolute;inset:3%;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,255,255,0) 0deg,rgba(255,255,255,.13) 38deg,rgba(255,255,255,0) 39deg);
+ -webkit-mask:radial-gradient(circle,transparent 0 21%,#000 22%);mask:radial-gradient(circle,transparent 0 21%,#000 22%);animation:rot 11s linear infinite}
+.orbit .st{position:absolute;border-radius:50%;background:#fff;opacity:.12;animation:twk ease-in-out infinite}
+@keyframes twk{50%{opacity:.95;transform:scale(1.8)}}
+.orbit .rp{position:absolute;inset:0;margin:auto;width:118px;height:118px;border-radius:50%;border:1px solid rgba(255,255,255,.45);opacity:0;animation:rip 4.2s ease-out infinite}
+@keyframes rip{0%{transform:scale(1);opacity:.5}100%{transform:scale(4.4);opacity:0}}
+.orbit .core{width:118px!important;height:118px!important;z-index:3}
+.orbit .txr{position:absolute;inset:0;margin:auto;width:200px;height:200px;overflow:visible;animation:rot 46s linear infinite reverse;z-index:3}
+.ring.r1{border:1px solid rgba(255,255,255,.28)}.ring.r2{border:1px dashed rgba(255,255,255,.22);animation-direction:reverse}.ring.r3{border:1px dotted rgba(255,255,255,.3)}
+.ring.r2 .ico i{animation-direction:reverse}
+.orbit:hover .ring,.orbit:hover .ico i{animation-play-state:paused}
+.ico i{position:relative}
+.ico i:hover{scale:1.2}
+.ico i:hover:after{content:attr(data-n);position:absolute;bottom:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 12px;border-radius:99px;background:#F2F2F2;color:#030303;font-family:'JetBrains Mono',monospace;font-size:.66rem;font-weight:600;letter-spacing:.05em;box-shadow:0 8px 24px rgba(0,0,0,.6);z-index:30;pointer-events:none}
+
+.ring,.orbit .aura,.orbit .sweep,.orbit .st,.orbit .rp,.orbit .txr{pointer-events:none}
+.ico i{pointer-events:auto}
+
+.ring:hover{z-index:20}.ico:hover{z-index:60}
+
+.pills{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-block;padding:11px 24px;border-radius:99px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.03);color:#F2F2F2;font-size:1.02rem;font-weight:500;letter-spacing:.005em;transition:.25s;cursor:default}
+.pill:hover{background:#F2F2F2;color:#030303;border-color:#F2F2F2;transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,255,255,.2)}
+@supports (animation-timeline:scroll()){.pills{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
+@media(max-width:800px){.pill{padding:9px 17px;font-size:.9rem}.pills{gap:10px}}
 </style>
 """, unsafe_allow_html=True)
 
@@ -454,25 +484,36 @@ st.markdown(f'''<div class="mono sh" style="margin-top:44px">Featured case study
 
 st.markdown('<div id="skills" class="sec" data-n="03"><div class="mono">03 / Technical skills</div><h2>Technical <span class="it">skills.</span></h2><p class="ab" style="margin-top:14px">Hover over the orbiting icons to explore the stack.</p></div><br>', unsafe_allow_html=True)
 sk1, sk2 = st.columns([1.1, 1], gap="large", vertical_alignment="center")
-R = {1: (100, 26), 2: (170, 38), 3: (240, 52)}
+R = {1: (115, 26), 2: (185, 38), 3: (255, 52)}
+import random
+_rng = random.Random(7)
+def stars(n=30):
+    out = ""
+    for _ in range(n):
+        ang, rad = _rng.uniform(0, 6.283), 290 * _rng.uniform(.18, 1) ** .5
+        x, y = 290 + rad * __import__("math").cos(ang), 290 + rad * __import__("math").sin(ang)
+        sz = _rng.choice((1.5, 2, 2, 3))
+        out += f'<b class="st" style="left:{x:.0f}px;top:{y:.0f}px;width:{sz}px;height:{sz}px;animation-duration:{_rng.uniform(3, 7):.1f}s;animation-delay:-{_rng.uniform(0, 6):.1f}s"></b>'
+    return out
 with sk1:
-    html = '<div class="orbit"><div class="core">DS<small>DATA SCIENCE</small></div>'
+    ring_text = "DATA SCIENCE · MACHINE LEARNING · DEEP LEARNING · ANALYTICS · "
+    html = ('<div class="orbit"><div class="aura"></div><div class="sweep"></div>' + stars()
+            + '<span class="rp"></span><span class="rp" style="animation-delay:1.4s"></span><span class="rp" style="animation-delay:2.8s"></span>')
     for ring, (r, dur) in R.items():
         items = [o for o in D["orbit"] if o[0] == ring]
-        html += f'<div class="ring" style="width:{2*r}px;height:{2*r}px;--d:{dur}s">'
+        html += f'<div class="ring r{ring}" style="width:{2*r}px;height:{2*r}px;--d:{dur}s">'
         for i, (_, kind, val, lab) in enumerate(items):
             u = icon_uri(val) if kind == "icon" else None
             inner = f'<img src="{u}" alt="{lab}">' if u else (val if kind == "text" else lab[:3])
-            html += f'<div class="ico" style="--t:{i*360//len(items)}deg;--r:{r}px;--d:{dur}s"><i title="{lab}">{inner}</i></div>'
+            html += f'<div class="ico" style="--t:{i*360//len(items)}deg;--r:{r}px;--d:{dur}s"><i data-n="{lab}">{inner}</i></div>'
         html += '</div>'
+    html += ('<svg class="txr" viewBox="0 0 200 200"><defs><path id="tp" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs>'
+             f'<text fill="rgba(255,255,255,.5)" font-size="8" font-family="JetBrains Mono,monospace" textLength="520" lengthAdjust="spacing"><textPath href="#tp">{ring_text}</textPath></text></svg>'
+             '<div class="core">DS<small>DATA SCIENCE</small></div>')
     st.markdown(html + '</div>', unsafe_allow_html=True)
 with sk2:
-    rows = ""
-    for i, (g, (d, ts, pf)) in enumerate(D["groups"].items(), 1):
-        tl = '<i>/</i>'.join(ts)
-        rows += (f'<div class="sr"><div class="hd"><span class="mono no">0{i}</span><h4>{g}</h4><span class="mono ds">{d}</span></div>'
-                 f'<div class="tls">{tl}</div>' + (f'<div class="pf2">↳ {pf}</div>' if pf else "") + '</div>')
-    st.markdown(f'<div class="sl">{rows}</div>', unsafe_allow_html=True)
+    pills = "".join(f'<span class="pill">{t}</span>' for t in D["skills"])
+    st.markdown(f'<div class="pills">{pills}</div>', unsafe_allow_html=True)
 
 @st.cache_data(show_spinner=False)
 def cert_img(slug):
@@ -480,19 +521,23 @@ def cert_img(slug):
         p = f"certs/{slug}.{ext}"
         if os.path.exists(p):
             im = Image.open(p).convert("RGB"); im.thumbnail((1600, 1600))
+            w, h = im.size
+            edge = [im.getpixel((x, y)) for x in (0, w - 1) for y in range(0, h, max(1, h // 20))] + [im.getpixel((x, y)) for y in (0, h - 1) for x in range(0, w, max(1, w // 20))]
+            bg = "#%02x%02x%02x" % tuple(sum(c[k] for c in edge) // len(edge) for k in range(3))
             buf = io.BytesIO(); im.save(buf, "JPEG", quality=80)
-            return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
-    return None
+            return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode(), bg
+    return None, None
 
 cc = ""
-for i, (issuer, title, slug, kind) in enumerate(D["certs"], 1):
-    u = cert_img(slug)
+for i, (issuer, title, slug, kind, link) in enumerate(D["certs"], 1):
+    u, bg = cert_img(slug)
     if u:
         im = (f'<input type="checkbox" id="z{i}" class="zc"><label for="z{i}" class="bk"></label>'
-              f'<label for="z{i}" class="im zl"><img src="{u}" alt="{title}"><span class="vw">View certificate</span><span class="cl mono">✕ Close</span></label>')
+              f'<label for="z{i}" class="im zl" style="background:{bg}"><img src="{u}" alt="{title}"><span class="vw">View certificate</span><span class="cl mono">✕ Close</span></label>')
     else:
         im = '<div class="im"><div class="ph2 mono">Certificate image coming soon</div></div>'
-    cc += f'<div class="cc">{im}<div class="bd"><span class="chip">{issuer}</span><span class="chip">{kind}</span><h4>{title}</h4></div></div>'
+    vf = f'<a class="vf" href="{link}" target="_blank">Verify ↗</a>' if link else ""
+    cc += f'<div class="cc">{im}<div class="bd"><span class="chip">{issuer}</span><span class="chip">{kind}</span><h4>{title}</h4>{vf}</div></div>'
 st.markdown(f'<div id="certs" class="sec" data-n="04"><div class="mono">04 / Certifications</div><h2>Certifications <span class="it">&amp; badges.</span></h2></div><br><div class="cg">{cc}</div>', unsafe_allow_html=True)
 
 st.markdown(f"""<div id="contact" class="big"><div class="mono">05 / Contact</div>
