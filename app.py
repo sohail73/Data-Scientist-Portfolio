@@ -6,7 +6,7 @@ from PIL import Image
 D = {
     "first": "Sohail", "last": "Khan",
     "role": "Data Scientist",
-    "tagline": "I build data products end to end: web scraping, SQL, statistics, machine learning and deployed Streamlit apps. Open to full-time data science roles.",
+    "tagline": "Turning messy data into models and live apps people actually use. Open to full-time data science roles.",
     "location": "Bhopal, India",
     "email": "sohail438216@gmail.com",
     "linkedin": "https://www.linkedin.com/in/sohail-khan73/",
@@ -17,8 +17,8 @@ D = {
     "about_lead": "I turn raw data into working machine learning products.",
     "about": [
         "I am a <b>B.Tech Data Science</b> student at Technocrats Institute of Technology, Bhopal, and I am looking for a <b>full-time data science role</b>.",
-        "My strength is <b>end-to-end work</b>: I scrape and clean data, explore it with statistics, build and compare machine learning models, and deploy them as apps. My capstone, a real estate <b>price prediction and recommendation platform on AWS</b>, is the best example.",
-        "I have also built an <b>email spam classifier</b> and a <b>mental health score predictor</b>, and I keep learning through Kaggle, HackerRank, NVIDIA and Anthropic courses.",
+        "I like problems that start with messy, real-world data and end with something people can use. For my <b>capstone</b> I scraped property listings from <b>99acres</b>, engineered features, compared <b>10 regression models</b> and shipped a Streamlit app on <b>AWS</b> that predicts prices, visualises the market and recommends properties.",
+        "Beyond the capstone, I have deployed a live <b>email spam classifier</b> and built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
     ],
     "facts": [("Based in", "Bhopal, India"), ("Education", "B.Tech, CSE (Data Science)"), ("College", "Technocrats Institute of Technology, Bhopal"), ("Email", "sohail438216@gmail.com")],
     "project": {
@@ -422,6 +422,31 @@ button[data-baseweb="tab"]{font-family:'JetBrains Mono';letter-spacing:.1em;text
 .pill:hover{background:#F2F2F2;color:#030303;border-color:#F2F2F2;transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,255,255,.2)}
 @supports (animation-timeline:scroll()){.pills{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
 @media(max-width:800px){.pill{padding:9px 17px;font-size:.9rem}.pills{gap:10px}}
+
+/* ---- intro animation when the page opens ---- */
+@keyframes nameIn{from{opacity:0;transform:translateY(46px);filter:blur(16px);clip-path:inset(-20% 110% -20% -10%)}to{clip-path:inset(-20% -10% -20% -10%)}}
+@keyframes photoIn{from{opacity:0;transform:scale(1.14);filter:blur(20px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}}
+@keyframes dropIn{from{opacity:0;transform:translateY(-22px)}}
+@keyframes bobY{50%{transform:translateY(5px)}}
+.nmi{display:inline-block;animation:nameIn 1.3s cubic-bezier(.2,.7,.2,1) both}
+.nm.a .nmi{animation-delay:.25s}.nm.b .nmi{animation-delay:.55s}
+.nm.b{background:none!important}
+.nm.b .nmi{background:linear-gradient(90deg,#FFFFFF,#8F8F8F);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ph img,.ph .fb{animation:photoIn 1.6s cubic-bezier(.2,.7,.2,1) .1s both}
+.stage .sub p{animation:fadeUp .9s ease .95s both}
+.stage .sub .btn:nth-of-type(1){animation:fadeUp .9s ease 1.15s both}.stage .sub .btn:nth-of-type(2){animation:fadeUp .9s ease 1.3s both}
+.fi{display:inline-block;animation:fadeUp 1s ease 1.5s both}
+.ar{display:inline-block;animation:bobY 1.6s ease-in-out infinite}
+.nav b{animation:dropIn .8s ease .1s both}.nav a{animation:dropIn .8s ease both}
+.nav a:nth-of-type(1){animation-delay:.3s}.nav a:nth-of-type(2){animation-delay:.4s}.nav a:nth-of-type(3){animation-delay:.5s}.nav a:nth-of-type(4){animation-delay:.6s}
+.ph .halo{position:absolute;left:50%;top:50%;width:165%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;z-index:-1}
+.ph .halo i{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(255,255,255,.16);animation:rot 60s linear infinite}
+.ph .halo i:nth-child(2){inset:13%;border:1px solid rgba(255,255,255,.1);animation-duration:38s;animation-direction:reverse}
+.ph .halo i:after{content:'';position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#fff;box-shadow:0 0 14px 3px rgba(255,255,255,.9)}
+.stage .st{position:absolute;border-radius:50%;background:#fff;opacity:.12;animation:twk ease-in-out infinite;pointer-events:none}
+@media(max-width:800px){.ph .halo{display:none}}
+@media(prefers-reduced-motion:reduce){.nmi,.ph img,.ph .fb,.fi,.stage .sub p,.stage .btn,.nav b,.nav a,.ar{animation:none!important}}
 </style>
 """, unsafe_allow_html=True)
 
@@ -431,14 +456,15 @@ nav_html = f"""<div class="nav"><b><span class="dot"></span>{D['first']}<span cl
 
 uri = photo_uri()
 img = f'<img src="{uri}" alt="{D["first"]} {D["last"]}">' if uri else f'<div class="fb">{D["first"][0]}</div>'
-st.markdown(f"""<div class="hero3"><div class="stage">
-{nav_html}
+_r = __import__("random").Random(11)
+hero_stars = "".join(f'<b class="st" style="left:{_r.uniform(2, 98):.0f}%;top:{_r.uniform(8, 92):.0f}%;width:{_r.choice((2, 2, 3))}px;height:{_r.choice((2, 2, 3))}px;animation-duration:{_r.uniform(3, 7):.1f}s;animation-delay:-{_r.uniform(0, 6):.1f}s"></b>' for _ in range(22))
+st.markdown(f"""<div class="hero3"><div class="stage">\n{hero_stars}\n{nav_html}
 <div class="top mono"><span class="typed">{D['typed']}</span></div>
-<div class="side l mono">{D['role']}<br>B.Tech · CSE (Data Science)<br>Technocrats Institute of Technology<br>Bhopal</div>
-<div class="nm a">{D['first'].upper()}</div>
-<div class="ph">{img}</div>
-<div class="nm b">{D['last'].upper()}</div>
-<div class="side r mono">Based in {D['location']}<br>Scroll to discover ↓</div>
+<div class="side l mono"><span class="fi">{D['role']}<br>B.Tech · CSE (Data Science)<br>Technocrats Institute of Technology<br>Bhopal</span></div>
+<div class="nm a"><span class="nmi">{D['first'].upper()}</span></div>
+<div class="ph"><div class="halo"><i></i><i></i></div>{img}</div>
+<div class="nm b"><span class="nmi">{D['last'].upper()}</span></div>
+<div class="side r mono"><span class="fi">Based in {D['location']}<br>Scroll to discover <span class="ar">↓</span></span></div>
 <div class="mcol mono">{D['role']} · B.Tech CSE (Data Science)<br>Technocrats Institute of Technology, Bhopal</div>
 <div class="sub"><p>{D['tagline']}</p>
 <a class="btn p" href="#work">View my project</a><a class="btn s" href="#contact">Contact me</a></div>
@@ -546,7 +572,7 @@ st.markdown(f"""<div id="contact" class="big"><div class="mono">05 / Contact</di
 if os.path.exists("resume.pdf"):
     with open("resume.pdf", "rb") as f:
         st.download_button("⬇ Download Resume", f, "Resume.pdf", use_container_width=True)
-st.markdown(f'<div class="foot mono"><span>© 2026 {D["first"]} {D["last"]}</span><span>Designed, coded &amp; deployed by me, from scratch</span><span>{D["location"]}</span></div>', unsafe_allow_html=True)
+st.markdown(f'<div class="foot mono"><span>© 2026</span><span>Every pixel designed, every line coded and deployed by {D["first"]} {D["last"]}</span><span>{D["location"]}</span></div>', unsafe_allow_html=True)
 
 try:  # optional extra: sets the tab icon from the page itself (page_icon above already does it)
     import streamlit.components.v1 as components
