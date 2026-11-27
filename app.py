@@ -447,6 +447,11 @@ button[data-baseweb="tab"]{font-family:'JetBrains Mono';letter-spacing:.1em;text
 .stage .st{position:absolute;border-radius:50%;background:#fff;opacity:.12;animation:twk ease-in-out infinite;pointer-events:none}
 @media(max-width:800px){.ph .halo{display:none}}
 @media(prefers-reduced-motion:reduce){.nmi,.ph img,.ph .fb,.fi,.stage .sub p,.stage .btn,.nav b,.nav a,.ar{animation:none!important}}
+
+.stage .sub .btn:nth-of-type(3){animation:fadeUp .9s ease 1.45s both}
+[data-testid="stDownloadButton"] button{border-radius:99px!important;background:#F2F2F2!important;border:0!important;padding:.65rem 1.4rem!important;transition:.25s}
+[data-testid="stDownloadButton"] button p{color:#030303!important;font-weight:600!important}
+[data-testid="stDownloadButton"] button:hover{background:#fff!important;box-shadow:0 10px 30px rgba(255,255,255,.25)!important;transform:translateY(-2px)}
 </style>
 """, unsafe_allow_html=True)
 
@@ -456,6 +461,10 @@ nav_html = f"""<div class="nav"><b><span class="dot"></span>{D['first']}<span cl
 
 uri = photo_uri()
 img = f'<img src="{uri}" alt="{D["first"]} {D["last"]}">' if uri else f'<div class="fb">{D["first"][0]}</div>'
+RESUME_FILE = "static/Sohail_Khan_Resume.pdf"
+RESUME_URL = "app/static/Sohail_Khan_Resume.pdf"
+HAS_RESUME = os.path.exists(RESUME_FILE)
+resume_btn = f'<a class="btn s" href="{RESUME_URL}" target="_blank">Resume ↗</a>' if HAS_RESUME else ""
 _r = __import__("random").Random(11)
 hero_stars = "".join(f'<b class="st" style="left:{_r.uniform(2, 98):.0f}%;top:{_r.uniform(8, 92):.0f}%;width:{_r.choice((2, 2, 3))}px;height:{_r.choice((2, 2, 3))}px;animation-duration:{_r.uniform(3, 7):.1f}s;animation-delay:-{_r.uniform(0, 6):.1f}s"></b>' for _ in range(22))
 st.markdown(f"""<div class="hero3"><div class="stage">\n{hero_stars}\n{nav_html}
@@ -467,7 +476,7 @@ st.markdown(f"""<div class="hero3"><div class="stage">\n{hero_stars}\n{nav_html}
 <div class="side r mono"><span class="fi">Based in {D['location']}<br>Scroll to discover <span class="ar">↓</span></span></div>
 <div class="mcol mono">{D['role']} · B.Tech CSE (Data Science)<br>Technocrats Institute of Technology, Bhopal</div>
 <div class="sub"><p>{D['tagline']}</p>
-<a class="btn p" href="#work">View my project</a><a class="btn s" href="#contact">Contact me</a></div>
+<a class="btn p" href="#work">View my project</a><a class="btn s" href="#contact">Contact me</a>{resume_btn}</div>
 </div></div>""", unsafe_allow_html=True)
 
 tools = "".join(f"<span>{t}</span>" for t in D["tools"] * 2)
@@ -482,7 +491,7 @@ with ab1:
     st.markdown(f'<h2 class="h2">{a} <span class="it">{b}</span></h2><p class="lead2">{D["about_lead"]}</p>{paras}', unsafe_allow_html=True)
 with ab2:
     rows = "".join(f'<div class="fact"><span class="mono">{a_}</span><b>{b_}</b></div>' for a_, b_ in D["facts"])
-    st.markdown(f'<div class="open"><span class="dot"></span>Open to full-time data science roles</div><div class="grp" style="padding:10px 26px;margin-top:6px">{rows}</div><a class="btn p" href="{D["github"]}" target="_blank">GitHub</a><a class="btn s" href="{D["linkedin"]}" target="_blank">LinkedIn</a>', unsafe_allow_html=True)
+    st.markdown(f'<div class="open"><span class="dot"></span>Open to full-time data science roles</div><div class="grp" style="padding:10px 26px;margin-top:6px">{rows}</div><a class="btn p" href="{D["github"]}" target="_blank">GitHub</a><a class="btn s" href="{D["linkedin"]}" target="_blank">LinkedIn</a>{resume_btn}', unsafe_allow_html=True)
 
 pc = ""
 for i, p in enumerate(D["projects"], 1):
@@ -568,10 +577,12 @@ st.markdown(f'<div id="certs" class="sec" data-n="04"><div class="mono">04 / Cer
 
 st.markdown(f"""<div id="contact" class="big"><div class="mono">05 / Contact</div>
 <h2>Something great<br>starts with <span class="it">a hello.</span></h2>
-<a class="btn p" href="mailto:{D['email']}">Let's connect</a><a class="btn s" href="{D['linkedin']}" target="_blank">LinkedIn</a><a class="btn s" href="{D['github']}" target="_blank">GitHub</a></div>""", unsafe_allow_html=True)
-if os.path.exists("resume.pdf"):
-    with open("resume.pdf", "rb") as f:
-        st.download_button("⬇ Download Resume", f, "Resume.pdf", use_container_width=True)
+<a class="btn p" href="mailto:{D['email']}">Let's connect</a><a class="btn s" href="{D['linkedin']}" target="_blank">LinkedIn</a><a class="btn s" href="{D['github']}" target="_blank">GitHub</a>{resume_btn}</div>""", unsafe_allow_html=True)
+if HAS_RESUME:
+    _, _mid, _ = st.columns([1, 1, 1])
+    with _mid:
+        with open(RESUME_FILE, "rb") as f:
+            st.download_button("⬇ Download Resume (PDF)", f, "Sohail_Khan_Resume.pdf", mime="application/pdf", use_container_width=True)
 st.markdown(f'<div class="foot mono"><span>© 2026</span><span>Every pixel designed, every line coded and deployed by {D["first"]} {D["last"]}</span><span>{D["location"]}</span></div>', unsafe_allow_html=True)
 
 try:  # optional extra: sets the tab icon from the page itself (page_icon above already does it)
