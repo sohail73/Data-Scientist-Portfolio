@@ -17,35 +17,36 @@ D = {
     "about_lead": "I turn raw data into working machine learning products.",
     "about": [
         "I am a <b>B.Tech Data Science</b> student at Technocrats Institute of Technology, Bhopal, and I am looking for a <b>full-time data science role</b>.",
-        "I like problems that start with messy, real-world data and end with something people can use. For my <b>capstone</b> I scraped property listings from <b>99acres</b>, engineered features, compared <b>10 regression models</b> and shipped a Streamlit app on <b>AWS</b> that predicts prices, visualises the market and recommends properties.",
-        "Beyond the capstone, I have deployed a live <b>email spam classifier</b> and built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
+        "I like problems that start with messy, real-world data and end with something people can use. My flagship project, <b>IPL InsightX</b>, is a cricket analytics and prediction platform I am building from scratch on <b>280K+ IPL records</b>, with interactive dashboards, ML predictions and a public <b>FastAPI</b> REST API. My real estate price prediction app, where I compared <b>10 regression models</b> and deployed on <b>AWS</b>, shows the same end-to-end approach.",
+        "I have also deployed a live <b>email spam classifier</b> and built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
     ],
     "facts": [("Based in", "Bhopal, India"), ("Education", "B.Tech, CSE (Data Science)"), ("College", "Technocrats Institute of Technology, Bhopal"), ("Email", "sohail438216@gmail.com")],
     "project": {
-        "tag": "Capstone · Machine Learning & Analytics",
-        "name": "Real Estate Analytics & Price Prediction Platform",
-        "summary": "An end-to-end data science application. I scraped property listings from 99acres, cleaned and engineered features, compared 10 regression models, and shipped a Streamlit app with price prediction, market analytics and a recommender system, deployed on AWS.",
+        "tag": "Flagship project · In progress",
+        "name": "IPL InsightX: Intelligent Cricket Analytics & Prediction Platform",
+        "summary": "An end-to-end cricket analytics platform I am building from scratch on 280K+ historical IPL records. It combines interactive analytics, machine learning predictions and a public REST API in one product.",
         "github": "", "demo": "",
         "steps": [
-            ("Data Gathering", "Self-scraped listings from 99acres and explored other property sites for a more diverse dataset."),
-            ("Cleaning & Merging", "Handled missing values, standardised formats and merged houses and flats into one dataset."),
-            ("Feature Engineering", "Created features such as luxury score, furnishing details, age of possession and area type."),
-            ("Exploratory Analysis", "Univariate and multivariate analysis, supported by Pandas Profiling."),
-            ("Outliers & Imputation", "Removed outliers and imputed missing values in key columns like area and bedrooms."),
-            ("Feature Selection", "Correlation, random forest and gradient boosting importance, permutation importance, LASSO, RFE and SHAP."),
-            ("Model Selection", "Compared 10 regression models and built a prediction pipeline with encoding."),
-            ("Deployment", "Packaged as a Streamlit app and deployed on AWS."),
+            ("Data Preprocessing", "Cleaning and preparing 280K+ historical IPL records for analysis."),
+            ("Exploratory Analysis", "EDA to understand teams, players, venues and match patterns."),
+            ("Statistical Analysis", "Statistical analysis of performance, toss impact and venue effects."),
+            ("Feature Engineering", "Building model-ready features from match and player history."),
+            ("Analytics Modules", "Interactive modules for team performance, batting, bowling, toss impact, venue statistics and match phases."),
+            ("Prediction Models", "Machine learning models for match winner, first innings score and player performance."),
+            ("Evaluation & Tuning", "Model evaluation and hyperparameter tuning to improve predictions."),
+            ("Public REST API", "A FastAPI service that serves IPL data and ML predictions to external applications."),
         ],
         "modules": [
-            ("Price Predictor", "Interactive app that estimates property prices using the selected regression pipeline."),
-            ("Analytics Module", "Geographical maps, amenity word clouds, scatter plots, pie charts and box plots of the market."),
-            ("Recommender System", "Three recommendation models based on top facilities, price details and location advantages."),
+            ("Analytics Dashboards", "Team performance, batting, bowling, toss impact, venue statistics and match-phase analysis with Plotly and Streamlit."),
+            ("Prediction Engine", "Predicts match winners, first innings scores and player performance."),
+            ("Comparison System & API", "Compare teams, players, seasons and venues, and access the data and predictions through a public FastAPI REST API."),
         ],
-        "models": ["Linear Regression", "SVR", "Random Forest", "MLP", "LASSO", "Ridge", "Gradient Boosting", "Decision Tree", "KNN", "ElasticNet"],
-        "stack": ["Web Scraping", "Data Cleaning", "Feature Engineering", "EDA", "Pandas Profiling", "Feature Selection", "SHAP", "Regression Modeling", "Recommender Systems", "Data Visualization", "Streamlit", "AWS"],
+        "models": ["Match winner", "First innings score", "Player performance"],
+        "stack": ["Python", "Pandas", "NumPy", "Scikit-learn", "FastAPI", "Streamlit", "Plotly", "EDA", "Feature Engineering", "Hyperparameter Tuning", "REST API"],
     },
     "projects": [
-        {"name": "Real Estate Analytics & Price Prediction Platform", "tag": "Capstone · Machine Learning", "desc": "Scraped 99acres listings, engineered features, compared 10 regression models and shipped a Streamlit app with price prediction, analytics and recommendations on AWS.", "stack": ["Web Scraping", "Regression Modeling", "Recommender Systems", "Streamlit", "AWS"], "case": True},
+        {"name": "IPL InsightX", "tag": "Flagship · In progress", "desc": "A cricket analytics and prediction platform built from scratch on 280K+ IPL records: interactive analytics, ML predictions and a public FastAPI REST API.", "stack": ["Python", "Scikit-learn", "FastAPI", "Streamlit", "Plotly"], "case": True},
+        {"name": "Real Estate Analytics & Price Prediction Platform", "tag": "Machine Learning · Deployed", "desc": "Property analysis and price prediction app. Compared 10 regression models and shipped a Streamlit app with price prediction, analytics and recommendations on AWS.", "stack": ["Regression Modeling", "Feature Selection", "Recommender Systems", "Streamlit", "AWS"], "github": "", "demo": ""},
         {"name": "Email Spam Classifier", "tag": "End-to-end project · Machine Learning", "desc": "A machine learning model that detects spam emails, built end to end and deployed as a live web app with Streamlit.", "stack": ["Python", "Machine Learning", "Streamlit"], "github": "https://github.com/sohail73/Email-Spam-Classifier", "demo": "https://email-spam-classifier-webapp.streamlit.app/"},
         {"name": "Mental Health Score Predictor", "tag": "Machine Learning", "desc": "A machine learning project that predicts a mental health score from input data.", "stack": ["Python", "Machine Learning"], "github": "", "demo": "", "soon": True},
     ],
@@ -56,15 +57,15 @@ D = {
         # ("NVIDIA", "Fundamentals of Deep Learning", "nvidia-deep-learning", "Certificate", ""),  # add back when the image is ready
         ("Anthropic", "Claude Code 101", "claude-code-101", "Badge", "https://academy.claude.com/verify/d6d1cecb97ac0529a8d2eea9652d2986"),
     ],
-    "skills": ["Python", "SQL", "MySQL", "Pandas", "NumPy", "Statistics", "Machine Learning", "Deep Learning", "Web Scraping",
-               "Plotly", "Matplotlib", "Seaborn", "Power BI", "Excel", "Streamlit", "Git", "GitHub"],
+    "skills": ["Python", "SQL", "MySQL", "Pandas", "NumPy", "Statistics", "Machine Learning", "Scikit-learn", "Deep Learning", "Web Scraping",
+               "Plotly", "Matplotlib", "Seaborn", "Power BI", "Excel", "Streamlit", "FastAPI", "Git", "GitHub"],
     "orbit": [
-        (1, "icon", "python", "Python"), (1, "icon", "pandas", "Pandas"), (1, "icon", "numpy", "NumPy"), (1, "text", "ML", "Machine Learning"), (1, "text", "DL", "Deep Learning"),
+        (1, "icon", "python", "Python"), (1, "icon", "pandas", "Pandas"), (1, "icon", "numpy", "NumPy"), (1, "text", "ML", "Machine Learning"), (1, "icon" if os.path.exists("assets/scikitlearn.svg") else "text", "scikitlearn" if os.path.exists("assets/scikitlearn.svg") else "SK", "Scikit-learn"), (1, "text", "DL", "Deep Learning"),
         (2, "text", "σ", "Statistics"), (2, "text", "SQL", "SQL"), (2, "icon", "mysql", "MySQL"),
         (2, "icon", "matplotlib", "Matplotlib"), (2, "text", "Sns", "Seaborn"), (2, "icon", "plotly", "Plotly"),
-        (3, "text", "Web", "Web Scraping"), (3, "icon", "streamlit", "Streamlit"), (3, "icon", "git", "Git"), (3, "icon", "github", "GitHub"),
+        (3, "text", "Web", "Web Scraping"), (3, "icon", "streamlit", "Streamlit"), (3, "icon" if os.path.exists("assets/fastapi.svg") else "text", "fastapi" if os.path.exists("assets/fastapi.svg") else "API", "FastAPI"), (3, "icon", "git", "Git"), (3, "icon", "github", "GitHub"),
     ],
-    "tools": ["Python", "NumPy", "Pandas", "SQL", "MySQL", "Statistics", "Machine Learning", "Deep Learning", "Web Scraping", "Matplotlib", "Seaborn", "Plotly", "Streamlit", "Power BI", "Excel", "Git", "GitHub"],
+    "tools": ["Python", "NumPy", "Pandas", "SQL", "MySQL", "Statistics", "Machine Learning", "Scikit-learn", "Deep Learning", "Web Scraping", "FastAPI", "Matplotlib", "Seaborn", "Plotly", "Streamlit", "Power BI", "Excel", "Git", "GitHub"],
 }
 # ==================================================
 
@@ -452,6 +453,9 @@ button[data-baseweb="tab"]{font-family:'JetBrains Mono';letter-spacing:.1em;text
 [data-testid="stDownloadButton"] button{border-radius:99px!important;background:#F2F2F2!important;border:0!important;padding:.65rem 1.4rem!important;transition:.25s}
 [data-testid="stDownloadButton"] button p{color:#030303!important;font-weight:600!important}
 [data-testid="stDownloadButton"] button:hover{background:#fff!important;box-shadow:0 10px 30px rgba(255,255,255,.25)!important;transform:translateY(-2px)}
+
+.pcs{grid-template-columns:repeat(2,1fr)!important}
+@media(max-width:800px){.pcs{grid-template-columns:1fr!important}}
 </style>
 """, unsafe_allow_html=True)
 
@@ -513,7 +517,7 @@ st.markdown(f'''<div class="mono sh" style="margin-top:44px">Featured case study
 <div class="feat"><h3>{P["name"]}</h3><p class="lead">{P["summary"]}</p><div>{btns}</div></div>
 <div class="mono sh">The pipeline</div><div class="pg">{steps}</div>
 <div class="mono sh">What the app does</div><div class="mods">{mods}</div>
-<div class="mono sh">Models compared</div><div>{models}</div>
+<div class="mono sh">What it predicts</div><div>{models}</div>
 <div class="mono sh">Skills used in this project</div><div>{stack}</div>
 <div class="pbar end"><span class="mono">● Project ends</span><a class="mono" href="#skills" style="color:#F2F2F2;text-decoration:none">Next: skills ↓</a></div></div>''', unsafe_allow_html=True)
 
