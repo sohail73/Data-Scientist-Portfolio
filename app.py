@@ -12,13 +12,12 @@ D = {
     "linkedin": "https://www.linkedin.com/in/sohail-khan73/",
     "github": "https://github.com/sohail73",
     "typed": "DATA SCIENCE · STATISTICS · MACHINE LEARNING",
-    "stats": [("10", "Regression models compared"), ("3", "Recommender systems built"), ("AWS", "Project deployed end to end"), ("B.Tech", "CSE · Data Science")],
     "about_big": ("Hi, I'm", "Sohail."),
     "about_lead": "I turn raw data into working machine learning products.",
     "about": [
         "I am a <b>B.Tech Data Science</b> student at Technocrats Institute of Technology, Bhopal, and I am looking for a <b>full-time data science role</b>.",
-        "I like problems that start with messy, real-world data and end with something people can use. My flagship project, <b>IPL InsightX</b>, is a cricket analytics and prediction platform I am building from scratch on <b>280K+ IPL records</b>, with interactive dashboards, ML predictions and a public <b>FastAPI</b> REST API. My real estate price prediction app, where I compared <b>10 regression models</b> and deployed on <b>AWS</b>, shows the same end-to-end approach.",
-        "I have also deployed a live <b>email spam classifier</b> and built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
+        "I like problems that start with messy, real-world data and end with something people can use. My flagship project, <b>IPL InsightX</b>, is a cricket analytics and prediction platform I am building from scratch on <b>280K+ IPL records</b>, with interactive dashboards, ML predictions and a public <b>FastAPI</b> REST API.",
+        "I have also built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
     ],
     "facts": [("Based in", "Bhopal, India"), ("Education", "B.Tech, CSE (Data Science)"), ("College", "Technocrats Institute of Technology, Bhopal"), ("Email", "sohail438216@gmail.com")],
     "project": {
@@ -46,8 +45,6 @@ D = {
     },
     "projects": [
         {"name": "IPL InsightX", "tag": "Flagship · In progress", "desc": "A cricket analytics and prediction platform built from scratch on 280K+ IPL records: interactive analytics, ML predictions and a public FastAPI REST API.", "stack": ["Python", "Scikit-learn", "FastAPI", "Streamlit", "Plotly"], "case": True},
-        {"name": "Real Estate Analytics & Price Prediction Platform", "tag": "Machine Learning · Deployed", "desc": "Property analysis and price prediction app. Compared 10 regression models and shipped a Streamlit app with price prediction, analytics and recommendations on AWS.", "stack": ["Regression Modeling", "Feature Selection", "Recommender Systems", "Streamlit", "AWS"], "github": "", "demo": ""},
-        {"name": "Email Spam Classifier", "tag": "End-to-end project · Machine Learning", "desc": "A machine learning model that detects spam emails, built end to end and deployed as a live web app with Streamlit.", "stack": ["Python", "Machine Learning", "Streamlit"], "github": "https://github.com/sohail73/Email-Spam-Classifier", "demo": "https://email-spam-classifier-webapp.streamlit.app/"},
         {"name": "Mental Health Score Predictor", "tag": "Machine Learning", "desc": "A machine learning project that predicts a mental health score from input data.", "stack": ["Python", "Machine Learning"], "github": "", "demo": "", "soon": True},
     ],
     "certs": [  # (issuer, title, image file name inside certs/, type, verify link)
