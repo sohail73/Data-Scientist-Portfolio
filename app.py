@@ -17,7 +17,7 @@ D = {
     "about": [
         "I am a <b>B.Tech Data Science</b> student at Technocrats Institute of Technology, Bhopal, and I am looking for a <b>full-time data science role</b>.",
         "I like problems that start with messy, real-world data and end with something people can use. My flagship project, <b>IPL InsightX</b>, is a cricket analytics and prediction platform I am building from scratch on <b>280K+ IPL records</b>, with interactive dashboards, ML predictions and a public <b>FastAPI</b> REST API.",
-        "I have also built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
+        "I have also deployed a live <b>email spam classifier</b> and built a <b>mental health score predictor</b>. I back my skills with certifications in Python, machine learning and SQL, and I am ready to bring the same end-to-end ownership to a data science team.",
     ],
     "facts": [("Based in", "Bhopal, India"), ("Education", "B.Tech, CSE (Data Science)"), ("College", "Technocrats Institute of Technology, Bhopal"), ("Email", "sohail438216@gmail.com")],
     "project": {
@@ -45,6 +45,7 @@ D = {
     },
     "projects": [
         {"name": "IPL InsightX", "tag": "Flagship · In progress", "desc": "A cricket analytics and prediction platform built from scratch on 280K+ IPL records: interactive analytics, ML predictions and a public FastAPI REST API.", "stack": ["Python", "Scikit-learn", "FastAPI", "Streamlit", "Plotly"], "case": True},
+        {"name": "Email Spam Classifier", "tag": "End-to-end project · Machine Learning", "desc": "A machine learning model that detects spam emails, built end to end and deployed as a live web app with Streamlit.", "stack": ["Python", "Machine Learning", "Streamlit"], "github": "https://github.com/sohail73/Email-Spam-Classifier", "demo": "https://email-spam-classifier-webapp.streamlit.app/"},
         {"name": "Mental Health Score Predictor", "tag": "Machine Learning", "desc": "A machine learning project that predicts a mental health score from input data.", "stack": ["Python", "Machine Learning"], "github": "", "demo": "", "soon": True},
     ],
     "certs": [  # (issuer, title, image file name inside certs/, type, verify link)
@@ -54,15 +55,15 @@ D = {
         # ("NVIDIA", "Fundamentals of Deep Learning", "nvidia-deep-learning", "Certificate", ""),  # add back when the image is ready
         ("Anthropic", "Claude Code 101", "claude-code-101", "Badge", "https://academy.claude.com/verify/d6d1cecb97ac0529a8d2eea9652d2986"),
     ],
-    "skills": ["Python", "SQL", "MySQL", "Pandas", "NumPy", "Statistics", "Machine Learning", "Scikit-learn", "Deep Learning", "Web Scraping",
-               "Plotly", "Matplotlib", "Seaborn", "Power BI", "Excel", "Streamlit", "FastAPI", "Git", "GitHub"],
+    "skills": ["Python", "SQL", "MySQL", "Pandas", "NumPy", "Statistics", "Machine Learning", "Scikit-learn", "Deep Learning", "PyTorch", "NLP", "Web Scraping",
+               "Plotly", "Matplotlib", "Seaborn", "Power BI", "Excel", "Streamlit", "FastAPI", "Pydantic", "Git", "GitHub"],
     "orbit": [
-        (1, "icon", "python", "Python"), (1, "icon", "pandas", "Pandas"), (1, "icon", "numpy", "NumPy"), (1, "text", "ML", "Machine Learning"), (1, "icon" if os.path.exists("assets/scikitlearn.svg") else "text", "scikitlearn" if os.path.exists("assets/scikitlearn.svg") else "SK", "Scikit-learn"), (1, "text", "DL", "Deep Learning"),
-        (2, "text", "σ", "Statistics"), (2, "text", "SQL", "SQL"), (2, "icon", "mysql", "MySQL"),
-        (2, "icon", "matplotlib", "Matplotlib"), (2, "text", "Sns", "Seaborn"), (2, "icon", "plotly", "Plotly"),
-        (3, "text", "Web", "Web Scraping"), (3, "icon", "streamlit", "Streamlit"), (3, "icon" if os.path.exists("assets/fastapi.svg") else "text", "fastapi" if os.path.exists("assets/fastapi.svg") else "API", "FastAPI"), (3, "icon", "git", "Git"), (3, "icon", "github", "GitHub"),
+        (1, "icon", "python", "Python"), (1, "icon", "pandas", "Pandas"), (1, "icon", "numpy", "NumPy"), (1, "text", "ML", "Machine Learning"), (1, "text", "DL", "Deep Learning"),
+        (2, "icon", "scikitlearn", "Scikit-learn"), (2, "icon", "pytorch", "PyTorch"), (2, "text", "NLP", "NLP"), (2, "text", "σ", "Statistics"), (2, "text", "SQL", "SQL"),
+        (2, "icon", "mysql", "MySQL"), (2, "icon", "matplotlib", "Matplotlib"), (2, "text", "Sns", "Seaborn"),
+        (3, "icon", "plotly", "Plotly"), (3, "text", "Web", "Web Scraping"), (3, "icon", "streamlit", "Streamlit"), (3, "icon", "fastapi", "FastAPI"), (3, "text", "Pyd", "Pydantic"), (3, "icon", "git", "Git"), (3, "icon", "github", "GitHub"),
     ],
-    "tools": ["Python", "NumPy", "Pandas", "SQL", "MySQL", "Statistics", "Machine Learning", "Scikit-learn", "Deep Learning", "Web Scraping", "FastAPI", "Matplotlib", "Seaborn", "Plotly", "Streamlit", "Power BI", "Excel", "Git", "GitHub"],
+    "tools": ["Python", "NumPy", "Pandas", "SQL", "MySQL", "Statistics", "Machine Learning", "Scikit-learn", "Deep Learning", "PyTorch", "NLP", "Web Scraping", "FastAPI", "Pydantic", "Matplotlib", "Seaborn", "Plotly", "Streamlit", "Power BI", "Excel", "Git", "GitHub"],
 }
 # ==================================================
 
@@ -451,7 +452,7 @@ button[data-baseweb="tab"]{font-family:'JetBrains Mono';letter-spacing:.1em;text
 [data-testid="stDownloadButton"] button p{color:#030303!important;font-weight:600!important}
 [data-testid="stDownloadButton"] button:hover{background:#fff!important;box-shadow:0 10px 30px rgba(255,255,255,.25)!important;transform:translateY(-2px)}
 
-.pcs{grid-template-columns:repeat(2,1fr)!important}
+.pcs{grid-template-columns:repeat(3,1fr)!important}
 @media(max-width:800px){.pcs{grid-template-columns:1fr!important}}
 </style>
 """, unsafe_allow_html=True)
