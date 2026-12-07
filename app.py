@@ -24,7 +24,7 @@ D = {
         "tag": "Flagship project · In progress",
         "name": "IPL InsightX: Intelligent Cricket Analytics & Prediction Platform",
         "summary": "An end-to-end cricket analytics platform I am building from scratch on 280K+ historical IPL records. It combines interactive analytics, machine learning predictions and a public REST API in one product.",
-        "github": "", "demo": "",
+        "github": "https://github.com/sohail73/IPL-InsightX", "demo": "https://ipl-insight-x.streamlit.app/",
         "steps": [
             ("Data Preprocessing", "Cleaning and preparing 280K+ historical IPL records for analysis."),
             ("Exploratory Analysis", "EDA to understand teams, players, venues and match patterns."),
